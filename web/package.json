@@ -1,0 +1,1 @@
+{"name":"qa-hosting-web","version":"1.0.0","private":true,"engines":{"node":">=20"},"scripts":{"build":"node build.js","start":"node server.js"},"dependencies":{"ms":"2.1.3"}}
